@@ -1,0 +1,2 @@
+/usr/bin/ar qc libh264bitstream.a CMakeFiles/h264bitstream.dir/h264_nal.c.o CMakeFiles/h264bitstream.dir/h264_sei.c.o CMakeFiles/h264bitstream.dir/h264_stream.c.o
+/usr/bin/ranlib libh264bitstream.a

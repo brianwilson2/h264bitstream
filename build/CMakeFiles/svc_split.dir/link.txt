@@ -1,0 +1,1 @@
+/usr/bin/cc CMakeFiles/svc_split.dir/svc_split.c.o -o svc_split  libh264bitstream.a 
